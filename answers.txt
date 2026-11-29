@@ -1,0 +1,28 @@
+Q 1 )
+a) process_creation.c (fork)
+I used fork() to create a child process. After that, both the parent and child started running. The parent got the child's
+PID, while the child got 0. Each process printed a different message. The output order was different in my run because both processes were running at the same time.
+
+b) simple_program.c
+I wrote a simple C program that prints one line. Then I used ldd to check the libraries needed by the program, such as libc.
+
+c) file1.c and
+I created two C files. The hello() function was in file1.c, and I called it from file2.c. I compiled both files separately and then linked them together to create one executable file.
+
+d) sleep, jobs, kill
+I used sleep 300 & to run a process in the background. Then I used jobs to check its status. I used kill -STOP to pause it and kill -CONT to resume it. Finally, I terminated the process using kill.
+
+e) Changing file1.c
+I changed the message inside the hello() function and ran make again. I noticed that only file1.c was compiled again because it was the file I changed. Then the linker combined the new object file with the old one, and the program printed the updated message.
+
+Q 2 ) Explain what is the job of the Linker ?
+
+That combines multiple object code files into one executable file
+In this example, the Linker connects (file1.c) and file2.c, allowing the( main()) function in (file2.c) to call the( hello() ) function defined in( file1.c).
+
+
+
+Q 3 ) Explain what is the job of the Loader ?
+
+The Loader loads the executable program into memory and prepares it for execution.
+ 
