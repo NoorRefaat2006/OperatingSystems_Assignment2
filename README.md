@@ -8,10 +8,16 @@ Lab 5 for the Operating Systems course (CSE233). This project shows how processe
 - make
 - ldd (usually comes with libc)
 
+## License
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file.
+
+
 ## Build and Run
 ```bash
 make
 make run
+make run
+
 
 Examples
 • process_creation.c: creates a child process with fork().
@@ -34,6 +40,4 @@ Author
 Noor Refaat
 
 
-## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file.
