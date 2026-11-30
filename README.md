@@ -27,19 +27,13 @@ It contains C programs that demonstrate basic operating system concepts, such as
 - ldd
 
 ## Installation
-
+Make sure GCC and Make are installed on your Linux system.
 Install the required tools:
-
-\`\`\`bash
 sudo apt install gcc make
-\`\`\`
 
 Clone the repository:
-
-\`\`\`bash
 git clone https://github.com/NoorRefaat2006/OperatingSystems_Assignment2.git
 cd OperatingSystems_Assignment2
-\`\`\`
 
 
 ## What I Learned
