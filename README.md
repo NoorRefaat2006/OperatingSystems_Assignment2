@@ -1,43 +1,52 @@
+Operating Systems – Assignment 2
+Project Overview
+This project was made for the Operating Systems course (CSE233) at Alamein University.
 
-# OperatingSystems_Assignment2
+It contains several C programs that demonstrate some basic OS concepts, such as creating processes using fork(), working with multiple C files, and understanding how the linker and loader work.
 
-Lab 5 for the Operating Systems course (CSE233). This project shows how processes are created and controlled with `fork()` and signals, and how the linker and loader work with a multi-file C program.
+Project Contents
+• process_creation.c: Creates a child process using fork().
+• file1.c and file2.c: Used to demonstrate how multiple C files are linked together.
+• simple_program.c: A simple program used to check shared libraries with ldd.
+• answers.txt: Contains answers and explanations about the linker and loader.
 
-## Requirements
-- gcc
-- make
-- ldd (usually comes with libc)
+Learning Objectives
+• Understand how fork() creates a new process.
+• Learn how to control processes.
+• Understand how the linker combines multiple files.
+• Learn how the loader works.
+• Practice compiling and running C programs on Linux.
 
-## License
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file.
+Requirements
+• GCC
+• Make
+• ldd (usually available on Linux)
 
+Installation
+Install the required tools:
 
-## Build and Run
-```bash
+sudo apt install gcc make
+Clone the repository:
+
+git clone YOUR_REPOSITORY_URL
+cd os-assignment2
+Build and Run
+Build the project:
+
 make
-make run
-make run
+Run the programs:
 
+./process_creation
+./output_program
+./simple_program
+Check shared libraries:
 
-Examples
-• process_creation.c: creates a child process with fork().
-• simple_program.c: a basic program, used with ldd to show shared libraries.
-• file1.c and file2.c: two files linked into output_program.
+ldd simple_program
+Clean generated files:
 
-Project Structure
-.
-├── process_creation.c
-├── simple_program.c
-├── file1.c
-├── file2.c
-├── Makefile
-├── answers.txt
-├── LICENSE
-├── README.md
-└── screenshots/
+make clean
+What I Learned
+While working on this assignment, I practiced using fork(), compiling C programs, and working with multiple source files. I also learned more about the linker, loader, and shared libraries.
 
-Author
-Noor Refaat
-
-
-
+License
+This project is licensed under the MIT License. See the LICENSE file for details.
